@@ -1,5 +1,7 @@
 <?php
 
+namespace WOFF2TTF;
+
 /**
  * Requires PHP >= 5.2 for pathinfo()
  */
@@ -236,3 +238,4 @@ class WOFF2TTF
         throw new Exception($message);
     }
 }
+
